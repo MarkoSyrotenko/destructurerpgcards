@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #cards{
+            display:grid;
+            grid-template-columns: 10% 10% 10% 10% 10% 10% 10% 10%;
+        }
+        #cards div{
+            padding:16px;
+            margin: 4px;
+            border-radius: 4px;
+        }
+        .Warrior{
+            border: 2px rgb(197, 88, 88) solid;
+        }
+        .Mage{
+            border: 2px rgb(73, 73, 221) solid;
+        }
+        .Ranger{
+            border: 2px rgb(138, 179, 44) solid;
+        }
+        .level10{
+            background-color: rgb(224, 240, 163);
+        }
+    </style>
+</head>
+<body>
+    <select name="filter"id="filter">
+        <option value="All">All</option>
+        <option value="Warrior">Warrior</option>
+        <option value="Mage">Mage</option>
+        <option value="Ranger">Ranger</option>
+    </select>
+    <div id="cards">
+    </div>
+    <script src="/main.js"></script>
+</body>
+</html>
